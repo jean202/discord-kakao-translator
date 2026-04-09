@@ -1,0 +1,15 @@
+{
+  "name": "discord-kakao-translator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Translate Discord messages to Korean and forward them to KakaoTalk.",
+  "scripts": {
+    "start": "node src/index.js",
+    "auth:kakao": "node src/kakao-auth.js",
+    "tray:build": "./scripts/build-tray-app.sh"
+  },
+  "dependencies": {
+    "discord.js": "^14.25.1"
+  }
+}
